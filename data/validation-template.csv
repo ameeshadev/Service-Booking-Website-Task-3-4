@@ -2,3 +2,6 @@ test_id,test_case,expected,observed,pass_fail,evidence
 T01,Normal input,Booking should be submitted successfully,Booking submitted successfully,PASS,Screenshot of successful booking
 T02,Missing or empty input,Required fields should not allow empty submission,Required field warning displayed,PASS,Screenshot of empty form validation
 T03,Constraint violation,Past booking date should be rejected,Please select today or a future date alert displayed,PASS,Screenshot of past date validation
+T04,Mobile testing,Website should fit mobile screen,Website displayed correctly on mobile,PASS,Screenshot of mobile view
+T05,Keyboard testing,All interactive elements should be keyboard accessible,Keyboard navigation tested; record any elements that did not receive focus,To be confirmed,Keyboard testing screenshot
+T06,Failed request,Error message should display when API is unavailable,Unable to load services message displayed,PASS,Screenshot of failed request
