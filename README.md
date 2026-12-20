@@ -38,3 +38,22 @@ Detailed test results are available in `validation-template.csv`.
 
 ## Author
 Student Project
+## Task 4 – Testing and Deployment
+
+### Testing Performed
+1. Mobile Responsiveness Testing
+2. Keyboard Navigation Testing
+3. Failed API Request Testing
+
+### Evidence
+- mobile-test.png
+- keyboard-test.png
+- failed-request.png
+
+### Test Results
+- Mobile testing: PASS (if verified)
+- Keyboard testing: Record actual result
+- Failed request testing: PASS (if error message appeared)
+
+### Limitations
+The project uses a local Flask API. The live GitHub Pages website cannot access the local API.
